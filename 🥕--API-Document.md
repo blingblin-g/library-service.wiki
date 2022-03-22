@@ -4,8 +4,7 @@
 - signin
 - signout
 
-## profile
-- set profile
+## History
 - what I borrowing
 - what I borrowed (history)
 
@@ -15,7 +14,7 @@
 - borrowing book
 - returning book
 
-## review
+## Review
 - create
 - list
 - update
